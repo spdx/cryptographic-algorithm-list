@@ -35,7 +35,7 @@ A composite expression constructed by combining smaller valid algorithm expressi
 ## Whitespace and Layout Constraints
 
 There MUST be white space and/or parentheses on either side of the operators AND and OR.
-In the tag:value format, a cryptographic algorithm expression MUST be on a single line, and MUST NOT include a line break in the middle of the expression.
+In the string format, a cryptographic algorithm expression MUST be on a single line, and MUST NOT include a line break in the middle of the expression.
 
 ## Case Sensitivity
 
@@ -66,7 +66,7 @@ The current set of valid short-form cryptographic identifiers and their exact gr
 ### Introduction
 
 More expressive composite cryptographic algorithm expressions can be constructed using OR and AND operators, which behave similarly to mapping mathematical terms via arithmetic expressions.
-For the tag:value format, any cryptographic expression consisting of more than one algorithm identifier and/or external reference may optionally be encapsulated by wrapping parentheses: ( ). Nested parentheses are also explicitly used to override standard evaluation hierarchies to specify a strict order of precedence.
+For the string format, any cryptographic expression consisting of more than one algorithm identifier and/or external reference may optionally be encapsulated by wrapping parentheses: ( ). Nested parentheses are also explicitly used to override standard evaluation hierarchies to specify a strict order of precedence.
 
 ### Disjunctive "OR" Operator
 

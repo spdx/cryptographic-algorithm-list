@@ -35,7 +35,7 @@ A composite expression constructed by combining smaller valid algorithm expressi
 ## Whitespace and Layout Constraints
 
 There MUST be white space and/or parentheses on either side of the operators AND and OR.
-In the tag:value format, a cryptographic algorithm expression MUST be on a single line, and MUST NOT include a line break in the middle of the expression.
+In the string format, a cryptographic algorithm expression MUST be on a single line, and MUST NOT include a line break in the middle of the expression.
 
 ## Case Sensitivity
 
@@ -50,9 +50,9 @@ Cryptographic identifiers (including base names pulled from the SPDX Cryptograph
 ## Simple Cryptographic Algorithm Expressions
 
 A simple cryptographic algorithm expression is composed of one of the following variations:
-An SPDX CryptographicAlgorithm List Short Form Identifier. For example: AES or RSA.
-An SPDX CryptographicAlgorithm List Short Form Identifier with appended parameters or parameter sets. This represents explicit constraints placed on a block cipher size, hashing digest size, or block mode. For example: AES-128 or AES-128-[GCM|CCM]. A `-*` parameter segment denotes a wildcard for a single unspecified parameter segment at the corresponding position. It indicates that any explicitly specified parameter segments are satisfied, while the parameter value at the `-*` position is unspecified. For example, `AES-[128|256]-*` denotes AES with the first AES parameter, `keyLength`, constrained to either `128` or `256`, and the next AES parameter segment, `operationMode`, left unspecified. Trailing unspecified parameter segments are considered to be wildcards.
-An SPDX user-defined external cryptographic algorithm reference: [%s"DocumentRef-" idstring ":"] %s"CryptographicAlgorithmRef-" idstring.
+- An SPDX Cryptographic Algorithm List Short Form Identifier. For example: AES or RSA.
+- An SPDX Cryptographic Algorithm List Short Form Identifier with appended parameters or parameter sets. This represents explicit constraints placed on a block cipher size, hashing digest size, or block mode. For example: AES-128 or AES-128-[GCM|CCM]. A `-*` parameter segment denotes a wildcard for a single unspecified parameter segment at the corresponding position. It indicates that any explicitly specified parameter segments are satisfied, while the parameter value at the `-*` position is unspecified. For example, `AES-[128|256]-*` denotes AES with the first AES parameter, `keyLength`, constrained to either `128` or `256`, and the next AES parameter segment, `operationMode`, left unspecified. Trailing unspecified parameter segments are considered to be wildcards. Within a parameter set (e.g., `[GCM|CCM]`), `|` acts as separates the list of allowed values for that parameter, meaning the parameter may take **any one** of the listed values. The pipe `|` only applies *inside* the square brackets `[]` and does not alter the precedence or grouping of the overall expression.  For example, `AES-128-[GCM|CCM]` means the `operationMode` parameter (at position 2) can be either `GCM` or `CCM` , but the `keyLength` (at position 1) must be exactly `128`. Example for `AES-128-[GCM|CCM] AND SHA-256` means `(AES-128-GCM OR AES-128-CCM) AND SHA-256` 
+- An SPDX user-defined external cryptographic algorithm reference: [%s"DocumentRef-" idstring ":"] %s"CryptographicAlgorithmRef-" idstring.
 
 ## Structural Reference Examples
 
@@ -66,7 +66,7 @@ The current set of valid short-form cryptographic identifiers and their exact gr
 ### Introduction
 
 More expressive composite cryptographic algorithm expressions can be constructed using OR and AND operators, which behave similarly to mapping mathematical terms via arithmetic expressions.
-For the tag:value format, any cryptographic expression consisting of more than one algorithm identifier and/or external reference may optionally be encapsulated by wrapping parentheses: ( ). Nested parentheses are also explicitly used to override standard evaluation hierarchies to specify a strict order of precedence.
+For the string format, any cryptographic expression consisting of more than one algorithm identifier and/or external reference may optionally be encapsulated by wrapping parentheses: ( ). Nested parentheses are also explicitly used to override standard evaluation hierarchies to specify a strict order of precedence.
 
 ### Disjunctive "OR" Operator
 

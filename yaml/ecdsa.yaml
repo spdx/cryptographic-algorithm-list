@@ -1,7 +1,8 @@
 id: ECDSA
 oid: 1.2.840.10045.4
 name: Elliptic Curve Digital Signature Algorithm
-cryptoClass: Asymmetric-Key-Algorithm/Digital-Signature
+cryptoClass: Asymmetric-Key-Algorithm
+cryptoSubClass: Digital-Signature
 commonkeySize: ['256', '384']
 specifiedkeySize: {min: '224', max: '521'}
 reference:

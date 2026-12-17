@@ -4,3 +4,6 @@ cryptoClass: Cryptographic-Hash-Function
 cryptoSubClass: Hash-Function
 commonkeySize: '128'
 specifiedkeySize: '128'
+reference:
+  - https://doi.org/10.17487/RFC1321
+  - https://datatracker.ietf.org/doc/rfc6151/

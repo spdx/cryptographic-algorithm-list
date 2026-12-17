@@ -4,3 +4,5 @@ cryptoClass: Asymmetric-Key-Algorithm
 cryptoSubClass: Key-Exchange-Mechanism
 commonkeySize: '512'
 specifiedkeySize: {min: '2048', max: '4096'}
+reference:
+  - https://doi.org/10.6028/NIST.SP.800-56Ar3

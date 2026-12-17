@@ -4,3 +4,6 @@ name: Password-Based Key Derivation Function 2
 cryptoClass: Key-Derivation-Function
 cryptoSubClass: Password-Based
 commonkeySize: '128'
+reference:
+  - https://doi.org/10.17487/RFC8018
+  - https://doi.org/10.6028/NIST.SP.800-132

@@ -3,3 +3,5 @@ name: Rabbit Stream Cipher
 cryptoClass: Symmetric-Key-Algorithm
 cryptoSubClass: Stream-Cipher
 commonkeySize: '128'
+reference:
+  - https://doi.org/10.17487/RFC4503

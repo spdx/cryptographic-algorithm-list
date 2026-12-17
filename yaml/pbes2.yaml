@@ -3,3 +3,5 @@ name: Password-Based Encryption Scheme 2
 cryptoClass: Key-Derivation-Function
 cryptoSubClass: Password-Based
 commonkeySize: '256'
+reference:
+  - https://doi.org/10.17487/RFC8018
